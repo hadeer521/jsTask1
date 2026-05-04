@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- style css -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+
+    <h1 id="demo">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque, assumenda.
+    </h1>
+
+    <hr/>
+
+    <h2>My First JavaScript</h2>
+
+    <button onclick="document.getElementById('result').innerHTML = Date()">
+      click me to display Date and Time
+    </button>
+
+    <h3 id="result"></h3>
+
+    <hr/>
+
+    <button  onclick="document.getElementById('myimage').src = 'images/pic_bulbon.gif'">
+     Turn on
+    </button>
+
+    <img src="images/pic_bulboff.gif" id="myimage" />
+
+    <button onclick=" document.getElementById('myimage').src = 'images/pic_bulboff.gif' ">
+     Turn off
+    </button>
+    <hr>
+
+    <script src="js/main.js"></script>
+
+  </body>
+
+</html>
